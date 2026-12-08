@@ -1,41 +1,58 @@
 words,meanings
-idiom,"n. 习语, 成语"
-ignore,v. 忽视
-illness,n. 疾病
-imagine,"vt. 想像, 设想"
-import,"v.&n. 进口, 输入"
-important,adj. 重要的
-impossible,adj. 不可能的
-impress,vt. 给……留下深刻印象
-improve,"vt. 改进, 更新"
-include,"vt. 包含, 包括"
-income,"n. 收入, 所得"
-increase,"v. &n. 增加, 繁殖"
-indeed,adv. 确实; 实在
-India,n. 印度
-indoor,"adj. 室内的, 户内的"
-industry,"n. 工业, 产业"
-infect,"v. 传染, 感染"
-informal,adj. 非正式的
-information,n. 信息
-inn,n. 小旅店; 小饭店
-insert,vt. 插入
-inside,"prep. 在……里面
-adv. 在里面"
-install,"v. 任命, 安装; 设置"
-instead,"adv. 代替, 顶替"
-insurance,n. 保险
-interest,"n. 兴趣, 趣味; 利息
-v. 使……感兴趣"
-interesting,adj. 有趣的
-international,adj. 国际的
-interrupt,"v. 打扰, 打断"
-interview,"n.&vt. 采访, 会见, 面试"
-introduce,vt. 介绍; 引进
-invent,"vt. 发明, 创造"
-invite,"vt. 邀请, 招待"
-issue,"n. 问题, 发行物
-v. 发布, 发行"
-Italy,n. 意大利
-item,"n. 项目, 条款"
-itself,pron. 它自己
+lab = laboratory,n. 实验室
+labour (美 labor),n. 劳动
+lack,"n.&vt. 缺乏, 缺少"
+ladder,n. 梯子
+language,n. 语言
+lantern,n. 灯笼; 提灯
+large,adj. 大的; 巨大的
+last,"adj. 最近的; 最后的
+adv. 最近; 最后
+n. 最后
+v. 持续"
+latest,"adj. 最近的, 最新的; 最晚的"
+latter,n. (两者之中的)后者
+law,"n. 法律, 法令; 定律"
+least,"n. 最少, 最少量"
+lecture,"n. 讲课, 演讲; 讲座
+v. 训斥; 讲课"
+left,"adj. 左边的
+adv. 向左
+n. 左, 左边"
+leisure,"n. 空闲时间, 闲暇"
+letter,n. 信; 字母
+level,"n. 水平线, 水平
+adj. 有水平的, 平稳的"
+light,"n. 光; 光源; 灯, 灯光
+vt. 点(火), 点燃
+adj. 明亮的; 轻的; 浅色的"
+lightning,n. 闪电
+like,"prep. 像, 跟……一样
+vt. 喜欢, 喜爱"
+likely,adj. 很可能的
+limit,"vt. 限制; 减少
+n. 界限"
+link,"v. 连接; 联系
+n. 环节; 联系; 纽带"
+litter,"v. 乱丢杂物
+n. 垃圾, 废弃物"
+live,"vi. 生活; 居住; 活着
+adj. 活的, 活着的; 实况, 现场(直播)的"
+lively,adj. 活泼的; 充满生气的
+liver,n. 肝脏
+local,adj. 当地的; 地方的
+location,n. 位置
+lock,"n. 锁
+vt. 锁, 锁上"
+lonely,"adj. 孤独的, 寂寞的"
+long,"adj. 长的, 远
+adv. 长久"
+look,"n. 看, 瞧
+v. 看, 观看
+v.link 看起来"
+loose,adj. 松散的; 宽松的
+lost,adj. 迷路的; 丢失的
+low,adj.&adv. 低; 矮
+luck,"n. 运气, 好运"
+luggage,n. (总称)行李
+luxury,"n. 奢侈, 奢侈品, 奢华"
